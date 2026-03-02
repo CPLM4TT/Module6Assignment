@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="com.example.csc325_firebase_webview_auth.view.LoginController"
+         tabClosingPolicy="UNAVAILABLE"
+         prefWidth="400" prefHeight="420">
+
+    <!-- SIGN IN TAB -->
+    <Tab text="Sign In">
+        <VBox spacing="12" alignment="CENTER" style="-fx-padding: 30;">
+            <Label text="Sign In" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <TextField     fx:id="loginEmail"    promptText="Email"/>
+            <PasswordField fx:id="loginPassword" promptText="Password"/>
+            <Button text="Sign In" onAction="#handleLogin" maxWidth="Infinity"/>
+            <Label fx:id="loginMessage" style="-fx-text-fill: red;"/>
+        </VBox>
+    </Tab>
+
+    <!-- REGISTER TAB -->
+    <Tab text="Register">
+        <VBox spacing="12" alignment="CENTER" style="-fx-padding: 30;">
+            <Label text="Create Account" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <TextField     fx:id="regName"     promptText="Full Name"/>
+            <TextField     fx:id="regMajor"    promptText="Major"/>
+            <TextField     fx:id="regAge"      promptText="Age"/>
+            <TextField     fx:id="regEmail"    promptText="Email"/>
+            <PasswordField fx:id="regPassword" promptText="Password"/>
+            <Button text="Register" onAction="#handleRegister" maxWidth="Infinity"/>
+            <Label fx:id="regMessage" style="-fx-text-fill: red;"/>
+        </VBox>
+    </Tab>
+
+</TabPane>
